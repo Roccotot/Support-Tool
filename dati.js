@@ -24,6 +24,7 @@ Italia - Soci - Sala 1 - Dolby CP500	10.58.85.14:161	ICMP
 Aurelia Antica - Grosseto - Coord	42.7429,11.1068	GEO
 Aurelia Antica - Grosseto - Rete - MikroTik	10.57.91.1:161	SNMP
 Aurelia Antica - Grosseto - Rete - TMS\t10.57.91.2:161\tSNMP
+Aurelia Antica - Grosseto - Rete - TMS Giuli\t10.57.91.2:8600\tSNMP
 Aurelia Antica - Grosseto - Sala 1 - Barco DP4K-19B + LLU\t10.57.91.12:161	SNMP
 Aurelia Antica - Grosseto - Sala 1 - Barco ICMP\t10.57.91.12:161	SNMP
 Aurelia Antica - Grosseto - Sala 1 - Dolby CP850\t10.57.91.14:161\tICMP
@@ -65,6 +66,7 @@ Clev Village - Chiusi -SI - Sala 06 - Dolby CP650\t10.56.70.64:161\tICMP
 Imperiale - Montecatini Terme - Coord	43.8838,10.7725	GEO
 Imperiale - Montecatini Terme - Rete - MikroTik\t10.57.97.1:161\tSNMP
 Imperiale - Montecatini Terme - Rete - TMS\t10.57.97.2:161\tSNMP
+Imperiale - Montecatini Terme - Rete - TMS Giuli\t10.57.97.2:8600\tSNMP
 Imperiale - Montecatini Terme - Sala 1 - Dolby IMS3000\t10.57.97.10:161\tSNMP
 Imperiale - Montecatini Terme - Sala 1 - Cinemeccanica DPC-80 + LUCILLA\t10.57.97.12:161\tSNMP
 Imperiale - Montecatini Terme - Sala 1 - Dolby CP750\t10.57.97.14:161\tICMP
