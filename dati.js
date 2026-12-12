@@ -680,9 +680,10 @@ Nuovo Cinema l'Unione - Girone - Sala 1 - Dolby CP650	192.168.1.14:161	ICMP
 Omnia Center - Prato - Coord	43.8742,11.0629	GEO
 Omnia Center - Prato - Sala 1 - Doremi IMS3000	10.57.59.10:161	ICMP
 Omnia Center - Prato - Sala 1 - NEC NC2041L	10.57.59.12:161	ICMP
-Omnia Center - Prato - Sala 1 - Dolby Processore Audio	10.57.59.14:161	ICMP
+Omnia Center - Prato - Sala 1 - Dolby CP750	10.57.59.14:161	ICMP
 Omnia Center - Prato - Sala 2 - Doremi NP-90MS02	10.57.59.20:161	ICMP
 Omnia Center - Prato - Sala 2 - NEC NC3541L	10.57.59.22:161	ICMP
+Omnia Center - Prato - Sala 2 - Dolby CP650	10.57.59.24:161	ICMP
 Omnia Center - Prato - Sala 3 - Doremi IMS3000	10.57.59.30:161	ICMP
 Omnia Center - Prato - Sala 3 - NEC NC2041L	10.57.59.32:161	ICMP
 Omnia Center - Prato - Sala 3 - JBL CPI2000	10.57.59.34:161	ICMP
@@ -691,27 +692,31 @@ Omnia Center - Prato - Sala 4 - NEC NC2041L	10.57.59.42:161	ICMP
 Omnia Center - Prato - Sala 4 - JBL CPI2000	10.57.59.44:161	ICMP
 Omnia Center - Prato - Sala 5 - Doremi NP-90MS02	10.57.59.50:161	ICMP
 Omnia Center - Prato - Sala 5 - NEC NC2041L	10.57.59.52:161	ICMP
+Omnia Center - Prato - Sala 5 - Dolby CP650	10.57.59.54:161	ICMP
 Omnia Center - Prato - Sala 6 - Doremi NP-90MS02	10.57.59.60:161	ICMP
 Omnia Center - Prato - Sala 6 - NEC NC3541L	10.57.59.62:161	ICMP
-Omnia Center - Prato - Sala 6 - Dolby Processore Audio	10.57.59.64:161	ICMP
+Omnia Center - Prato - Sala 6 - Dolby CP750	10.57.59.64:161	ICMP
 Omnia Center - Prato - Sala 7 - Doremi NP-90MS02	10.57.59.70:161	ICMP
 Omnia Center - Prato - Sala 7 - NEC NC2041L	10.57.59.72:161	ICMP
-Omnia Center - Prato - Sala 7 - Dolby Processore Audio	10.57.59.74:161	ICMP
+Omnia Center - Prato - Sala 7 - Dolby CP750	10.57.59.74:161	ICMP
 Omnia Center - Prato - Sala 8 - Doremi NP-90MS02	10.57.59.80:161	ICMP
 Omnia Center - Prato - Sala 8 - NEC NC2041L	10.57.59.82:161	ICMP
-Omnia Center - Prato - Sala 8 - Dolby Processore Audio	10.57.59.84:161	ICMP
+Omnia Center - Prato - Sala 8 - Dolby CP750	10.57.59.84:161	ICMP
 Omnia Center - Prato - Sala 9 - Doremi NP-90MS02	10.57.59.90:161	ICMP
 Omnia Center - Prato - Sala 9 - NEC NC2041L	10.57.59.92:161	ICMP
-Omnia Center - Prato - Sala 9 - Dolby Processore Audio	10.57.59.94:161	ICMP
+Omnia Center - Prato - Sala 9 - Dolby CP750	10.57.59.94:161	ICMP
 Omnia Center - Prato - Sala 10 - Doremi NP-90MS02	10.57.59.100:161	ICMP
 Omnia Center - Prato - Sala 10 - NEC NC2041L	10.57.59.102:161	ICMP
+Omnia Center - Prato - Sala 10 - Dolby CP650	10.57.59.104:161	ICMP
 Omnia Center - Prato - Sala 11 - Doremi NP-90MS02	10.57.59.110:161	ICMP
 Omnia Center - Prato - Sala 11 - NEC NC2041L	10.57.59.112:161	ICMP
+Omnia Center - Prato - Sala 11 - Dolby CP650	10.57.59.114:161	ICMP
 Omnia Center - Prato - Sala 12 - Doremi IMS3000	10.57.59.120:161	ICMP
 Omnia Center - Prato - Sala 12 - NEC NC2041L	10.57.59.122:161	ICMP
-Omnia Center - Prato - Sala 12 - Dolby Processore Audio	10.57.59.124:161	ICMP
+Omnia Center - Prato - Sala 12 - Dolby CP750	10.57.59.124:161	ICMP
 Omnia Center - Prato - Sala 13 - Doremi NP-90MS02	10.57.59.130:161	ICMP
 Omnia Center - Prato - Sala 13 - NEC NC2041L	10.57.59.132:161	ICMP
+Omnia Center - Prato - Sala 13 - Dolby CP650	10.57.59.134:161	ICMP
 Omnia Center - Prato - Sala 14 - Doremi NP-90MS02	10.57.59.140:161	ICMP
 Omnia Center - Prato - Sala 14 - NEC NC2041L	10.57.59.142:161	ICMP
 Omnia Center - Prato - Sala 14 - JBL CPI2000	10.57.59.144:161	ICMP
