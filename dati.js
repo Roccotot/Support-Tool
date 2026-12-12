@@ -685,8 +685,10 @@ Omnia Center - Prato - Sala 2 - Doremi NP-90MS02	10.57.59.20:161	ICMP
 Omnia Center - Prato - Sala 2 - NEC NC3541L	10.57.59.22:161	ICMP
 Omnia Center - Prato - Sala 3 - Doremi IMS3000	10.57.59.30:161	ICMP
 Omnia Center - Prato - Sala 3 - NEC NC2041L	10.57.59.32:161	ICMP
+Omnia Center - Prato - Sala 3 - JBL CPI2000	10.57.59.34:161	ICMP
 Omnia Center - Prato - Sala 4 - Doremi IMS3000	10.57.59.40:161	ICMP
 Omnia Center - Prato - Sala 4 - NEC NC2041L	10.57.59.42:161	ICMP
+Omnia Center - Prato - Sala 4 - JBL CPI2000	10.57.59.44:161	ICMP
 Omnia Center - Prato - Sala 5 - Doremi NP-90MS02	10.57.59.50:161	ICMP
 Omnia Center - Prato - Sala 5 - NEC NC2041L	10.57.59.52:161	ICMP
 Omnia Center - Prato - Sala 6 - Doremi NP-90MS02	10.57.59.60:161	ICMP
@@ -712,6 +714,7 @@ Omnia Center - Prato - Sala 13 - Doremi NP-90MS02	10.57.59.130:161	ICMP
 Omnia Center - Prato - Sala 13 - NEC NC2041L	10.57.59.132:161	ICMP
 Omnia Center - Prato - Sala 14 - Doremi NP-90MS02	10.57.59.140:161	ICMP
 Omnia Center - Prato - Sala 14 - NEC NC2041L	10.57.59.142:161	ICMP
+Omnia Center - Prato - Sala 14 - JBL CPI2000	10.57.59.144:161	ICMP
 `,
   estivi: `
 Flog - Firenze - Coord	43.7930,11.2460	GEO
