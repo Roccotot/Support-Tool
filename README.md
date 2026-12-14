@@ -30,7 +30,11 @@ senza internet. ExcelJS (~900 KB) viene caricato solo al primo click su
   (verde = tutto online, arancione = parziale, rosso = solo router online).
 - **Vista Per tipo** — dispositivi raggruppati per categoria e modello, ordinati
   per anno di uscita.
-- Filtri: VPN / Online / Offline (rete locale) / Estivi / Al chiuso / Tutti.
+- Filtri: VPN / Online / Offline (rete locale) / Estivi / Al chiuso /
+  TMS Giuli / Tutti.
+  **TMS Giuli** mostra solo i cinema che nei dati hanno un dispositivo
+  "TMS Giuli" (il numero accanto al tasto li conta): per aggiungerne uno
+  basta la riga `… - Rete - TMS Giuli<TAB>IP:porta<TAB>…` nel suo blocco.
   **Online** mostra i cinema in VPN ma, di ognuno, solo i dispositivi che
   hanno risposto al controllo, MikroTik esclusi; spariscono le sale e i cinema senza niente di raggiungibile, e
   i riquadri in alto contano solo quello che risponde. Anche l'export CSV
