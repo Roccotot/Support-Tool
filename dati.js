@@ -511,9 +511,14 @@ Arno - Pisa - Sala 1 - Barco DP2K-12C	192.168.1.12:161	ICMP
 Arno - Pisa - Sala 1 - Dolby CP750	192.168.1.14:161	ICMP
 
 Arsenale - Pisa - Coord	43.7138,10.4035	GEO
-Arsenale - Pisa - Sala 1 - Doremi ShowVault	192.168.1.10:161	ICMP
-Arsenale - Pisa - Sala 1 - Christie CP2210	192.168.1.12:161	ICMP
-Arsenale - Pisa - Sala 1 - Dolby CP750	192.168.1.14:161	ICMP
+// IP dal TMS Giuli (13-14 dicembre): non seguono lo schema .10/.12/.14
+Arsenale - Pisa - Rete - TMS Giuli	192.168.1.31:80	ICMP
+Arsenale - Pisa - Sala 1 Arsenale - Doremi ShowVault	192.168.1.70:161	ICMP
+Arsenale - Pisa - Sala 1 Arsenale - Christie CP2210	192.168.1.33:161	ICMP
+Arsenale - Pisa - Sala 1 Arsenale - Dolby CP750	192.168.1.136:161	ICMP
+Arsenale - Pisa - Sala 2 San Martino - Barco DP2K-10S	192.168.1.234:161	ICMP
+Arsenale - Pisa - Sala 2 San Martino - Barco ICMP	192.168.1.234:161	ICMP
+Arsenale - Pisa - Sala 2 San Martino - Dolby Processore Audio	192.168.1.236:161	ICMP
 
 Caffè Lanteri - Pisa - Coord	43.7140,10.4200	GEO
 Caffè Lanteri - Pisa - Sala 1 - Christie IMB-S4	192.168.1.12:161	ICMP

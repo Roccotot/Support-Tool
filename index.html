@@ -473,6 +473,12 @@ header{position:relative;z-index:200;flex-shrink:0;background:rgba(7,9,14,0.97);
 #cf-online{color:#04140a;background:#1db954;border-color:#1db954;font-weight:700}
 #cf-online:hover{background:#25d366;border-color:#25d366;color:#04140a}
 #cf-online.active{background:var(--lime);color:#04140a}
+/* TMS GIULI: azzurro come i pulsanti TMS */
+#cf-giuli{color:#4dd0e1;border-color:rgba(77,208,225,0.45);background:rgba(77,208,225,0.08)}
+#cf-giuli:hover{background:rgba(77,208,225,0.2);color:#fff}
+#cf-giuli.active{background:rgba(77,208,225,0.22);color:#fff}
+.cf-count{font-size:9px;opacity:.8;letter-spacing:1px}
+.cf-count:not(:empty)::before{content:'· '}
 /* Tasto attivo: bordo rosso, che si vede anche sul verde di ONLINE.
    Fatto con box-shadow per non cambiare le dimensioni del tasto. */
 .cf-btn.active,.mf-btn.active,#cf-online.active{border-color:var(--crimson);box-shadow:0 0 0 1px var(--crimson)}
@@ -561,6 +567,11 @@ header{position:relative;z-index:200;flex-shrink:0;background:rgba(7,9,14,0.97);
     <button id="cf-chiuso" class="cf-btn" onclick="setCinemaFilter('chiuso')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
       AL CHIUSO
+    </button>
+    <button id="cf-giuli" class="cf-btn" onclick="setCinemaFilter('giuli')"
+      title="Solo i cinema con il TMS Giuli installato">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      TMS GIULI <span class="cf-count" id="giuliCount"></span>
     </button>
     <button id="cf-tutti" class="cf-btn" onclick="setCinemaFilter('tutti')">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="12" height="12"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
@@ -1270,7 +1281,7 @@ function clearSearch() {
 // mostrare. L'elenco si riallinea a fine giro, non a ogni singolo ping,
 // così le card non saltano sotto il mouse.
 let _onlyProblems = false;
-function pingedFilter(f) { return f === 'vpn' || f === 'online' || f === 'chiuso' || f === 'tutti'; }
+function pingedFilter(f) { return ['vpn','online','chiuso','giuli','tutti'].includes(f); }
 function problemsActive() { return _onlyProblems && pingedFilter(_cFilter) && _cFilter !== 'online'; }
 
 // ── SOLO ONLINE ───────────────────────────────────────────────
@@ -1491,7 +1502,7 @@ async function autoPing() {
     const seen = new Set();
     const grid = document.getElementById('cinemasGrid');
     const dots = [...(grid ? grid.querySelectorAll('[data-pk]') : [])].filter(d => {
-      if ((_cFilter === 'tutti' || _cFilter === 'chiuso') && !d.dataset.ip.startsWith('10.')) return false;
+      if (['tutti','chiuso','giuli'].includes(_cFilter) && !d.dataset.ip.startsWith('10.')) return false;
       if (seen.has(d.dataset.pk)) return false;
       const card = d.closest('.cinema-card');
       const isRouter = d.dataset.router === '1';
@@ -2154,7 +2165,13 @@ function syncTypeIndex() {
 }
 
 // ── FILTER HELPERS ────────────────────────────────────────────
-const FILTERS = ['vpn','online','offline','estivi','chiuso','tutti'];
+const FILTERS = ['vpn','online','offline','estivi','chiuso','giuli','tutti'];
+
+// ── TMS GIULI ─────────────────────────────────────────────────
+// Cinema con il TMS Giuli: quelli che nei dati hanno un dispositivo
+// "TMS Giuli". Per aggiungerne uno basta la riga nel suo blocco di dati.
+const hasGiuli = c => Object.values(c.rooms).flat().some(d => /\bgiuli\b/i.test(d.label));
+const GIULI_CINEMAS = ALL_CINEMAS.filter(hasGiuli).sort((a,b) => a.city.localeCompare(b.city));
 const _VIEWS  = ['cinema','mappa','bytype'];
 const _VIEW_LABELS = {cinema:'Cinema', mappa:'Mappa', bytype:'Per tipo'};
 
@@ -2180,8 +2197,8 @@ function loadUiState() {
   if (!_VIEWS.includes(_state.view)) _state.view = 'cinema';
   if (!FILTERS.includes(_state.cFilter)) _state.cFilter = 'vpn';
   // ONLINE esiste solo nella vista Cinema
-  if (!FILTERS.includes(_state.mFilter) || _state.mFilter === 'online') _state.mFilter = 'vpn';
-  if (!FILTERS.includes(_state.tFilter) || _state.tFilter === 'online') _state.tFilter = 'tutti';
+  if (!FILTERS.includes(_state.mFilter) || ['online','giuli'].includes(_state.mFilter)) _state.mFilter = 'vpn';
+  if (!FILTERS.includes(_state.tFilter) || ['online','giuli'].includes(_state.tFilter)) _state.tFilter = 'tutti';
   if (typeof _state.q !== 'string') _state.q = '';
 }
 
@@ -2217,6 +2234,7 @@ function getCinemasForFilter(f) {
   if (f === 'vpn' || f === 'online') return DATA.vpn;
   if (f === 'offline') return DATA.offline;
   if (f === 'estivi')  return DATA.estivi;
+  if (f === 'giuli')   return GIULI_CINEMAS;
   if (f === 'chiuso')  return [...DATA.vpn, ...DATA.offline].sort((a,b) => a.city.localeCompare(b.city));
   return ALL_CINEMAS.slice().sort((a,b) => a.city.localeCompare(b.city));
 }
@@ -2230,6 +2248,7 @@ function setCinemaFilter(f) {
     offline:'Cinema Offline — Rete Locale',
     estivi: 'Cinema Estivi ☀️',
     chiuso: 'Tutti i Cinema al Chiuso',
+    giuli:  'Cinema con TMS Giuli',
     tutti:  'Tutti i Cinema'
   };
   const t = document.getElementById('cinemaTitle'); if(t) t.textContent = titles[f];
@@ -2388,6 +2407,11 @@ function applyState() {
       el.title = (j.commit.message || '').split('\n')[0];
     })
     .catch(() => {});
+})();
+
+(function () {
+  const el = document.getElementById('giuliCount');
+  if (el) el.textContent = GIULI_CINEMAS.length;
 })();
 
 loadUiState();
