@@ -24,7 +24,6 @@ Italia - Soci - Sala 1 - Dolby CP500	10.58.85.14:161	ICMP
 Aurelia Antica - Grosseto - Coord	42.7429,11.1068	GEO
 Aurelia Antica - Grosseto - Rete - MikroTik	10.57.91.1:161	SNMP
 Aurelia Antica - Grosseto - Rete - TMS\t10.57.91.2:161\tSNMP
-Aurelia Antica - Grosseto - Rete - TMS Giuli\t10.57.91.2:8600\tSNMP
 Aurelia Antica - Grosseto - Sala 1 - Barco DP4K-19B + LLU\t10.57.91.12:161	SNMP
 Aurelia Antica - Grosseto - Sala 1 - Barco ICMP\t10.57.91.12:161	SNMP
 Aurelia Antica - Grosseto - Sala 1 - Dolby CP850\t10.57.91.14:161\tICMP
@@ -170,7 +169,6 @@ Nuova Aurora - Sansepolcro - Sala 2 - Dolby CP750\t10.58.78.24:161\tICMP
 
 Splendor - Massa - Coord	44.0277,10.1055	GEO
 Splendor - Massa - Rete - MikroTik\t10.58.71.1:161\tSNMP
-Splendor - Massa - Rete - TMS Giuli\t10.58.71.2:8600\tSNMP
 Splendor - Massa - Sala 01 - Doremi DCP2000\t10.58.71.10:161\tSNMP
 Splendor - Massa - Sala 01 - Cinemeccanica DPC-80\t10.58.71.12:161\tSNMP
 Splendor - Massa - Sala 01 - Dolby CP750\t10.58.71.14:161\tICMP
