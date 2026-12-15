@@ -64,7 +64,6 @@ Clev Village - Chiusi -SI - Sala 06 - Dolby CP650\t10.56.70.64:161\tICMP
 
 Imperiale - Montecatini Terme - Coord	43.8838,10.7725	GEO
 Imperiale - Montecatini Terme - Rete - MikroTik\t10.57.97.1:161\tSNMP
-Imperiale - Montecatini Terme - Rete - TMS\t10.57.97.2:161\tSNMP
 Imperiale - Montecatini Terme - Rete - TMS Giuli\t10.57.97.2:8600\tSNMP
 Imperiale - Montecatini Terme - Sala 1 - Dolby IMS3000\t10.57.97.10:161\tSNMP
 Imperiale - Montecatini Terme - Sala 1 - Cinemeccanica DPC-80 + LUCILLA\t10.57.97.12:161\tSNMP
